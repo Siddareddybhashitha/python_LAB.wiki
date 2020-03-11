@@ -41,15 +41,15 @@ DATASETS:
 
 1)
 Here the user can input all values including null values. We are using combinations on arrays to avoid printing null subset values.
-
+![](https://github.com/Siddareddybhashitha/python_LAB/blob/master/documentation/Task1.jpg)
 
 
  
 
 2)
 We used update to merge method dictionaries and sorted the concatenated dictionary using lamda.
+![](https://github.com/Siddareddybhashitha/python_LAB/blob/master/documentation/Task2.jpg)
 
- 
 
 3)
 In this it takes all the details of passengers and displays the result.
